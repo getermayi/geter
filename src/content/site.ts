@@ -54,7 +54,7 @@ export const site = {
   instagram: "https://instagram.com/getermayi",
   instagramHandle: "@getermayi",
   linkedin: "TODO", // TODO: full LinkedIn URL (icon appears once set)
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://getermayi.com", // TODO: final domain
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://getermayi.vercel.app", // TODO: switch to your own domain when you add one
   portrait: "", // TODO: "/images/geter.webp" (portrait, ~1200×1500)
   availability: "Taking on a couple of new projects",
 
