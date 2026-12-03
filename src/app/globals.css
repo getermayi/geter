@@ -293,6 +293,17 @@
 @keyframes rise { 0% { transform: translate3d(0, 20px, 60px) scale(.6); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate3d(0, -90px, 60px) scale(1); opacity: 0; } }
 .rise { animation: rise 3.2s ease-out infinite; }
 
+/* App phone: tiles pulse gently, a notification slides out */
+@keyframes tile { 0%, 80%, 100% { transform: translateZ(0); } 40% { transform: translateZ(14px) scale(1.04); } }
+.app-tile { display: block; animation: tile 4s ease-in-out infinite; }
+@keyframes notify { 0%, 10% { transform: translate3d(30px, 0, 70px) scale(.8); opacity: 0; } 20%, 70% { transform: translate3d(0, 0, 70px) scale(1); opacity: 1; } 85%, 100% { transform: translate3d(0, -20px, 70px) scale(.95); opacity: 0; } }
+.notify { animation: notify 5s cubic-bezier(.22,1,.36,1) infinite; white-space: nowrap; }
+
+/* Dashboard: tilted panel, bars grow and settle */
+.dash { width: 260px; height: 190px; transform: rotateX(50deg) rotateZ(-30deg); animation: browser-float 10s ease-in-out infinite; }
+.dash-bar { transform-origin: bottom; animation: bar 3.6s cubic-bezier(.22,1,.36,1) infinite; }
+@keyframes bar { 0% { transform: scaleY(.15); } 35%, 85% { transform: scaleY(1); } 100% { transform: scaleY(.15); } }
+
 /* 3 · Browser window with floating layers */
 .browser { width: 250px; height: 180px; transform: rotateX(52deg) rotateZ(-32deg); animation: browser-float 10s ease-in-out infinite; }
 @keyframes browser-float { 0%,100% { transform: rotateX(52deg) rotateZ(-32deg) translateZ(0); } 50% { transform: rotateX(50deg) rotateZ(-26deg) translateZ(16px); } }

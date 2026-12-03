@@ -72,7 +72,7 @@ export const site = {
       { text: "attention", em: true },
       { text: "they deserve." },
     ],
-    sub: "I work with business owners on the things that bring people through the door: a brand they remember, content worth stopping for, a website that's easy to book from, and quiet automations that make sure every message gets a reply.",
+    sub: "I build with AI and technology to solve real business problems, the smart way. Brand, content and marketing that bring people in. Websites, apps, dashboards and AI agents that do the heavy lifting.",
     primaryCta: "See my work",
     secondaryCta: "Get in touch",
     chips: ["New enquiry · just now", "Replied in 3 seconds", "Booked for Saturday"],
@@ -89,7 +89,7 @@ export const site = {
     prefix: "Let's make sure people",
     // These words rotate in the headline.
     words: ["notice it.", "remember it.", "choose it.", "book it."],
-    line: "Most businesses don't have a quality problem. They have a visibility problem. That's the part I fix.",
+    line: "Most businesses don't have a quality problem. They have a visibility and systems problem. I fix both, with design, marketing and AI.",
     journey: [
       { title: "Seen", body: "In the right feeds" },
       { title: "Trusted", body: "At first glance" },
@@ -131,39 +131,57 @@ export const site = {
         object: "browser",
       },
       {
-        label: "Ads",
-        title: "Reach the *right* people.",
-        body: "Meta campaigns aimed at your city. Every rupee accounted for.",
-        tags: ["Meta ads", "Lead generation", "Local targeting"],
-        tint: "#F97316",
-        textTint: "#C2410C", // darker shade for text contrast
-        object: "rings",
+        label: "Mobile apps",
+        title: "Your business, in their *pocket*.",
+        body: "Fast, beautiful iOS and Android apps people actually keep.",
+        tags: ["iOS & Android", "App design", "Launch"],
+        tint: "#DB2777",
+        textTint: "#BE185D", // darker shade for text contrast
+        object: "app",
       },
       {
-        label: "Systems",
-        title: "Never miss a *lead*.",
-        body: "AI replies, automatic follow-ups and numbers you can actually read.",
-        tags: ["AI automation", "n8n", "Reporting"],
+        label: "Software",
+        title: "Run it all from *one* screen.",
+        body: "Custom software and live dashboards built around how you work.",
+        tags: ["Custom software", "Dashboards", "Integrations"],
+        tint: "#0284C7",
+        textTint: "#0369A1", // darker shade for text contrast
+        object: "dashboard",
+      },
+      {
+        label: "AI agents",
+        title: "A team that *never* sleeps.",
+        body: "Custom agentic AI and workflow automation that replies, follows up and gets work done.",
+        tags: ["Agentic AI", "AI agents", "Workflow automation", "n8n"],
         tint: "#16A34A",
         textTint: "#15803D", // darker shade for text contrast
         object: "network",
+      },
+      {
+        label: "Growth",
+        title: "Digital marketing at *scale*.",
+        body: "Campaigns, funnels and tracking that grow with you. Every rupee accounted for.",
+        tags: ["Meta ads", "Lead generation", "Analytics"],
+        tint: "#F97316",
+        textTint: "#C2410C", // darker shade for text contrast
+        object: "rings",
       },
     ],
   },
 
   capabilities: [
-    "Brand identity",
-    "Content strategy",
-    "Reels",
-    "Cinematic video",
-    "Motion graphics",
-    "Social media",
-    "Meta ads",
+    "AI agents",
+    "Agentic AI",
+    "Workflow automation",
+    "Mobile apps",
+    "Custom software",
+    "Dashboards",
     "Websites",
-    "WhatsApp booking",
-    "AI automation",
+    "Brand identity",
+    "Reels & video",
+    "Digital marketing",
+    "Meta ads",
     "n8n",
-    "Reporting",
   ],
 
   approach: {
@@ -183,12 +201,12 @@ export const site = {
     headingLines: ["Entrepreneur by nature.", "*Curious* by default."],
     short: [
       "I'm Geter, an entrepreneur from Itanagar who learns something new every single day.",
-      "Tech, AI, marketing, design. I use whatever solves the problem, then make it simple enough to keep working.",
+      "I build AI and technology to solve problems the best way possible: apps, custom software, AI agents and marketing that scales. Then I make it simple enough to keep working.",
     ],
     long: [
       "I'm Geter Mayi, an entrepreneur based in Itanagar, Arunachal Pradesh.",
       "I'm curious about everything: how businesses grow, how people decide, how AI is changing the way we work. I learn something new almost every day, and put it to use straight away.",
-      "My favourite thing is a real problem. A business that's brilliant at its craft but invisible online. Enquiries slipping away at midnight. Ads with no clear return. I look at it from every angle, through tech, AI, marketing and design, and build what fixes it.",
+      "My favourite thing is a real problem. A business that's brilliant at its craft but invisible online. Enquiries slipping away at midnight. Ads with no clear return. I look at it from every angle and build what fixes it: AI agents and automated workflows, mobile apps, custom software and dashboards, and digital marketing that works at scale.",
       "Alongside client work, I'm building MenuScan.ai, a digital menu and ordering system for restaurants.",
     ],
     belief: "Give me a problem. I'll find the system that solves it.",
@@ -204,6 +222,7 @@ export const site = {
 
   faqs: [
     { q: "What kind of businesses do you work with?", a: "Mostly local and growing businesses: clinics, cafés, salons, studios, academies, bakeries, event and retail brands. If you serve customers in a city or region, we'll probably get along." },
+    { q: "Do you build apps, software and AI agents?", a: "Yes. Alongside brand and marketing, I build mobile apps, custom software and dashboards, and custom AI agents that automate real workflows, from replying to enquiries to running reports." },
     { q: "Do I need everything you offer?", a: "Not at all. Most people start with one thing, often a website or content, and add more only if it makes sense." },
     { q: "Do you work outside Arunachal?", a: "Yes. I'm based in Itanagar and happily work with businesses across the Northeast and the rest of India." },
     { q: "How long before I see a difference?", a: "Things like instant replies and easier booking help right away. Content and ads tend to build momentum over two to three months." },
@@ -216,7 +235,7 @@ export const site = {
     sub: "Tell me a little about your business and what you'd like to change. I usually reply the same day.",
     formTitle: "Or write to me here",
     formSub: "A few lines is plenty. I'll get back to you with some thoughts, no strings attached.",
-    interests: ["Brand & design", "Content & video", "Website & booking", "Ads", "Automation", "Not sure yet"],
+    interests: ["Brand & content", "Website", "Mobile app", "Custom software", "AI & automation", "Marketing", "Not sure yet"],
     // "Rs" instead of the rupee symbol: that glyph is outside the Latin font subset and would load an extra ~84 KB font file.
     budgets: ["Under Rs 15,000", "Rs 15,000 – 40,000", "Rs 40,000 – 1,00,000", "Rs 1,00,000+", "Not sure yet"],
     responsePromise: "I usually reply within a few hours.",

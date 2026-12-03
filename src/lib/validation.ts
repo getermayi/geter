@@ -18,7 +18,7 @@ export const contactSchema = z.object({
   business: text(rules.business),
   email: z.string().trim().max(rules.email.max, rules.email.msg).regex(EMAIL_RE, rules.email.msg),
   whatsapp: phone,
-  interests: z.array(z.enum(site.contact.interests as [string, ...string[]])).max(5).default([]),
+  interests: z.array(z.enum(site.contact.interests as [string, ...string[]])).max(10).default([]),
   budget: z.union([z.enum(site.contact.budgets as [string, ...string[]]), z.literal("")]).optional(),
   message: text(rules.message),
 });

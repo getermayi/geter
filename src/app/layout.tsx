@@ -14,7 +14,7 @@ const instrument = Instrument_Serif({ subsets: ["latin"], weight: "400", style: 
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter", display: "swap" });
 
 const description =
-  "Geter Mayi works with local businesses in Itanagar, Arunachal Pradesh and across India on brand, content, websites, ads and simple automations that help them grow.";
+  "Geter Mayi builds AI and technology that solve real business problems: AI agents and workflow automation, mobile apps, custom software and dashboards, websites, brand and digital marketing at scale. Based in Itanagar, Arunachal Pradesh.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -67,7 +67,7 @@ const jsonLd = {
   email: `mailto:${site.email}`,
   telephone: site.phone.replace(/\s/g, ""),
   address: { "@type": "PostalAddress", addressLocality: "Itanagar", addressRegion: "Arunachal Pradesh", addressCountry: "IN" },
-  knowsAbout: ["Branding", "Content strategy", "Video", "Web design", "Meta advertising", "Marketing automation"],
+  knowsAbout: ["Agentic AI", "AI agents", "Workflow automation", "Mobile app development", "Custom software", "Dashboards", "Web development", "Branding", "Digital marketing"],
   sameAs: [site.instagram, site.linkedin].filter((u) => !u.includes("TODO")),
 };
 

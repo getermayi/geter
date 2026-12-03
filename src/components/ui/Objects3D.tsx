@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import { Scene } from "./Scene";
 
-export type ObjectKind = "cube" | "phone" | "browser" | "rings" | "network";
+export type ObjectKind = "cube" | "phone" | "app" | "browser" | "dashboard" | "rings" | "network";
 
 const vars = (c: string) => ({ "--c": c }) as CSSProperties;
 
@@ -55,6 +55,67 @@ function Phone({ tint }: { tint: string }) {
       </div>
       <div className="floor-shadow" />
     </>
+  );
+}
+
+/** Mobile apps: a phone running a clean app UI, with a notification popping out. */
+function AppPhone({ tint }: { tint: string }) {
+  return (
+    <>
+      <div className="bob">
+        <div className="p3d phone" style={vars(tint)}>
+          <div className="phone-body" />
+          <div className="absolute inset-[8px] overflow-hidden rounded-[23px] bg-[#f6f5f1]">
+            <div className="h-20 px-3 pt-4" style={{ background: `linear-gradient(160deg, ${tint}, color-mix(in srgb, ${tint} 55%, #0b0d12))` }}>
+              <span className="block h-2 w-14 rounded-full bg-white/70" />
+              <span className="mt-2 block h-3 w-20 rounded-full bg-white" />
+            </div>
+            <div className="-mt-5 grid grid-cols-3 gap-2 px-3">
+              {Array.from({ length: 6 }).map((_, i) => (
+                <span key={i} className="app-tile aspect-square rounded-xl bg-white shadow-[0_6px_14px_-8px_rgba(11,13,18,.35)]" style={{ animationDelay: `${i * 0.25}s` }}>
+                  <span className="m-2 block h-3 w-3 rounded-md" style={{ background: i % 2 ? "#0b0d12" : tint, opacity: 0.85 }} />
+                </span>
+              ))}
+            </div>
+            <div className="mt-3 space-y-2 px-3">
+              <span className="block h-8 rounded-xl bg-white" />
+              <span className="block h-8 rounded-xl bg-white" />
+            </div>
+          </div>
+          <div className="pop notify px-3 py-2 text-[11px]" style={{ left: -48, top: 40 }}>
+            <span className="mr-1.5 inline-block h-2 w-2 rounded-full" style={{ background: tint }} /> New order
+          </div>
+        </div>
+      </div>
+      <div className="floor-shadow" />
+    </>
+  );
+}
+
+/** Software & dashboards: a floating dashboard panel with live bars and a chart line. */
+function Dashboard({ tint }: { tint: string }) {
+  const bars = [46, 72, 58, 88, 64, 96];
+  return (
+    <div className="p3d dash" style={vars(tint)}>
+      <div className="layer" style={{ inset: 0, background: "#fff", border: "1px solid rgba(11,13,18,.08)" }} />
+      <div className="layer grid grid-cols-3 gap-2 p-3" style={{ inset: "0 0 auto 0", height: 56, transform: "translateZ(14px)", background: "transparent", boxShadow: "none" }}>
+        {["#0b0d12", tint, "#e6e8ec"].map((c, i) => (
+          <span key={i} className="rounded-lg" style={{ background: c, opacity: i === 2 ? 1 : 0.9 }} />
+        ))}
+      </div>
+      <div className="layer flex items-end gap-2 px-4 pb-4" style={{ inset: "66px 0 0 0", transform: "translateZ(34px)", background: "transparent", boxShadow: "none" }}>
+        {bars.map((h, i) => (
+          <span
+            key={i}
+            className="dash-bar flex-1 rounded-t-md"
+            style={{ height: `${h}%`, background: i === bars.length - 1 ? tint : `color-mix(in srgb, ${tint} 35%, #e6e8ec)`, animationDelay: `${i * 0.15}s` }}
+          />
+        ))}
+      </div>
+      <div className="layer grid place-items-center text-[11px] font-semibold text-white" style={{ left: 176, top: 12, width: 84, height: 30, borderRadius: 999, background: "#0b0d12", transform: "translateZ(60px)" }}>
+        +38% ↑
+      </div>
+    </div>
   );
 }
 
@@ -142,6 +203,8 @@ export function Object3D({ kind, tint, className }: { kind: ObjectKind; tint: st
     <Scene className={className}>
       {kind === "cube" && <Cube tint={tint} />}
       {kind === "phone" && <Phone tint={tint} />}
+      {kind === "app" && <AppPhone tint={tint} />}
+      {kind === "dashboard" && <Dashboard tint={tint} />}
       {kind === "browser" && <Browser tint={tint} />}
       {kind === "rings" && <Rings tint={tint} />}
       {kind === "network" && <Network tint={tint} />}
