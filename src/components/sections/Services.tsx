@@ -1,41 +1,7 @@
 import type { CSSProperties } from "react";
 import { site } from "@/content/site";
 import { MaskHeading } from "@/components/ui/MaskHeading";
-
-/** Three floating layers in isometric 3D, tinted per service. Pure CSS. */
-function IsoStack({ tint }: { tint: string }) {
-  return (
-    <div className="iso relative aspect-square w-full" aria-hidden="true">
-      <div className="iso-stack">
-        {[0, 1, 2].map((i) => (
-          <div
-            key={i}
-            className="iso-plate border border-white/40"
-            style={
-              {
-                "--z": i * 34,
-                background:
-                  i === 2
-                    ? `linear-gradient(135deg, ${tint}, ${tint}cc)`
-                    : i === 1
-                      ? `linear-gradient(135deg, ${tint}55, ${tint}22)`
-                      : "linear-gradient(135deg, rgba(11,13,18,0.10), rgba(11,13,18,0.03))",
-              } as CSSProperties
-            }
-          >
-            {i === 2 && (
-              <div className="absolute inset-0 grid grid-cols-3 gap-2 p-5 opacity-60">
-                {Array.from({ length: 6 }).map((_, k) => (
-                  <span key={k} className="rounded-md bg-white/50" />
-                ))}
-              </div>
-            )}
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
+import { Object3D, type ObjectKind } from "@/components/ui/Objects3D";
 
 export function Services() {
   const s = site.services;
@@ -67,7 +33,7 @@ export function Services() {
                     <h3 className="mt-8 max-w-[16ch] font-display text-[34px] font-semibold leading-[1.02] tracking-[-0.04em] md:text-[56px]">
                       {item.title.split(/(\*[^*]+\*)/).map((part, j) =>
                         part.startsWith("*") ? (
-                          <span key={j} className="serif-em" style={{ color: item.tint }}>
+                          <span key={j} className="serif-em" style={{ color: item.textTint }}>
                             {part.slice(1, -1)}
                           </span>
                         ) : (
@@ -86,12 +52,10 @@ export function Services() {
                   </ul>
                 </div>
                 <div
-                  className="relative hidden items-center justify-center overflow-hidden md:col-span-5 md:flex"
-                  style={{ background: `radial-gradient(90% 80% at 60% 40%, ${item.tint}1f, transparent 70%)` }}
+                  className="relative order-first flex h-[240px] items-center justify-center overflow-hidden md:order-none md:col-span-5 md:h-auto"
+                  style={{ background: `radial-gradient(90% 80% at 55% 45%, ${item.tint}22, transparent 70%)` }}
                 >
-                  <div className="w-[86%]">
-                    <IsoStack tint={item.tint} />
-                  </div>
+                  <Object3D kind={item.object as ObjectKind} tint={item.tint} className="h-full w-full scale-[0.72] md:scale-100" />
                 </div>
               </article>
             </li>

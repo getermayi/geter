@@ -4,7 +4,9 @@ import { site } from "@/content/site";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { UIProvider } from "@/components/layout/UIProvider";
+import { Cursor } from "@/components/ui/Cursor";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
+import { SmoothScroll } from "@/components/ui/SmoothScroll";
 import "./globals.css";
 
 const sora = Sora({ subsets: ["latin"], weight: ["600"], variable: "--font-sora", display: "swap" });
@@ -79,7 +81,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
+        <SmoothScroll />
         <ScrollProgress />
+        <Cursor />
         <UIProvider>
           <Navbar />
           <main id="main" tabIndex={-1} className="outline-none">

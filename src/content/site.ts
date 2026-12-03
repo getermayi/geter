@@ -83,9 +83,20 @@ export const site = {
     names: ["Lynn Luxe Event Studio", "TP Cakes & Bakes", "Siang Trust Yoga", "Dental clinics in Aalo & Itanagar"],
   },
 
-  statementEyebrow: "Hello",
-  statement:
-    "Most of the people I work with are already very good at what they do. What usually needs care is everything around it: how people find them, what they see first, and how quickly someone gets back to them. That's the part I love working on.",
+  hello: {
+    eyebrow: "Hello",
+    lead: "Your work is great.",
+    prefix: "Let's make sure people",
+    // These words rotate in the headline.
+    words: ["notice it.", "remember it.", "choose it.", "book it."],
+    line: "Most businesses don't have a quality problem. They have a visibility problem. That's the part I fix.",
+    journey: [
+      { title: "Seen", body: "In the right feeds" },
+      { title: "Trusted", body: "At first glance" },
+      { title: "Chosen", body: "Over the rest" },
+      { title: "Booked", body: "In one tap" },
+    ],
+  },
 
   services: {
     eyebrow: "What I do",
@@ -98,6 +109,8 @@ export const site = {
         body: "Identity and visuals people remember at first glance.",
         tags: ["Identity", "Design", "Guidelines"],
         tint: "#2F5BFF",
+        textTint: "#2F5BFF", // darker shade for text contrast
+        object: "cube",
       },
       {
         label: "Content",
@@ -105,6 +118,8 @@ export const site = {
         body: "Reels, cinematic video and posts with a point of view.",
         tags: ["Reels", "Cinematic video", "Motion"],
         tint: "#7C5CFF",
+        textTint: "#6D4AFF", // darker shade for text contrast
+        object: "phone",
       },
       {
         label: "Web",
@@ -112,6 +127,8 @@ export const site = {
         body: "Fast websites and WhatsApp booking that turn interest into appointments.",
         tags: ["Websites", "Booking", "WhatsApp flows"],
         tint: "#0EA5A4",
+        textTint: "#0F766E", // darker shade for text contrast
+        object: "browser",
       },
       {
         label: "Ads",
@@ -119,6 +136,8 @@ export const site = {
         body: "Meta campaigns aimed at your city. Every rupee accounted for.",
         tags: ["Meta ads", "Lead generation", "Local targeting"],
         tint: "#F97316",
+        textTint: "#C2410C", // darker shade for text contrast
+        object: "rings",
       },
       {
         label: "Systems",
@@ -126,6 +145,8 @@ export const site = {
         body: "AI replies, automatic follow-ups and numbers you can actually read.",
         tags: ["AI automation", "n8n", "Reporting"],
         tint: "#16A34A",
+        textTint: "#15803D", // darker shade for text contrast
+        object: "network",
       },
     ],
   },

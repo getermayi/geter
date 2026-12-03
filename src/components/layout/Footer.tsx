@@ -2,6 +2,7 @@ import { ArrowUpRight, Phone } from "lucide-react";
 import Link from "next/link";
 import { site, telHref, whatsappHref } from "@/content/site";
 import { isTodo } from "@/lib/utils";
+import { DotWave } from "@/components/ui/DotWave";
 import { EmailCopy } from "@/components/ui/EmailCopy";
 import { InstagramIcon, LinkedInIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { Reveal } from "@/components/ui/Reveal";
@@ -19,6 +20,7 @@ export function Footer() {
     <footer id="site-footer" className="relative overflow-hidden bg-dark text-white">
       <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.03]" />
       <div aria-hidden="true" className="animate-blob pointer-events-none absolute -bottom-60 left-1/4 h-[560px] w-[760px] rounded-full bg-accent/25 blur-[160px]" />
+      <DotWave className="pointer-events-none absolute inset-x-0 bottom-0 h-[60%] w-full opacity-60 [mask-image:linear-gradient(to_bottom,transparent,#000_35%)]" />
 
       <div className="container-x relative pb-10 pt-24 md:pt-32">
         <Reveal>

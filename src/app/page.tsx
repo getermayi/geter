@@ -6,14 +6,14 @@ import { FAQ } from "@/components/sections/FAQ";
 import { Hero } from "@/components/sections/Hero";
 import { SelectedWork } from "@/components/sections/SelectedWork";
 import { Services } from "@/components/sections/Services";
-import { Statement } from "@/components/sections/Statement";
+import { Hello } from "@/components/sections/Hello";
 import { TestimonialsLazy } from "@/components/sections/TestimonialsLazy";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <Statement />
+      <Hello />
       <Services />
       <SelectedWork />
       <Capabilities />
