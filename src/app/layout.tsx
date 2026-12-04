@@ -19,7 +19,7 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Geter Mayi · Helping local businesses grow online | Itanagar",
+    default: "Geter Mayi · AI systems, software & growth for business | Itanagar",
     template: "%s · Geter Mayi",
   },
   description,
@@ -27,6 +27,11 @@ export const metadata: Metadata = {
   authors: [{ name: site.name }],
   keywords: [
     "Geter Mayi",
+    "AI agents",
+    "agentic AI",
+    "workflow automation",
+    "mobile app development",
+    "custom software",
     "business growth",
     "Itanagar",
     "Arunachal Pradesh",
@@ -43,10 +48,10 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "/",
     siteName: "Geter Mayi",
-    title: "Geter Mayi · Helping local businesses grow online",
+    title: "Geter Mayi · AI systems, software & growth for business",
     description,
   },
-  twitter: { card: "summary_large_image", title: "Geter Mayi · Helping local businesses grow online", description },
+  twitter: { card: "summary_large_image", title: "Geter Mayi · AI systems, software & growth for business", description },
   robots: { index: true, follow: true },
   formatDetection: { telephone: false },
 };

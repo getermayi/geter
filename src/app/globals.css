@@ -250,7 +250,7 @@
    3D OBJECTS (pure CSS). Animations only run while in view (.is-playing).
    ═════════════════════════════════════════════════════════════════════ */
 .scene3d { perspective: 1000px; position: relative; display: grid; place-items: center; }
-.scene3d:not(.is-playing) * { animation-play-state: paused !important; }
+.scene3d:not(.is-playing) *, .scene3d[data-active="false"] * { animation-play-state: paused !important; }
 .scene3d-in { position: relative; animation: fade-in .8s var(--ease) both; }
 .p3d { transform-style: preserve-3d; position: relative; }
 .face { position: absolute; inset: 0; border-radius: 18px; backface-visibility: hidden; }

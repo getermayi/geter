@@ -8,7 +8,17 @@ import { cn } from "@/lib/utils";
  * - The object is only mounted when it comes near the screen (keeps the first load light).
  * - Its animations only run while it is visible (.is-playing), which keeps scrolling smooth.
  */
-export function Scene({ children, className, style }: { children: ReactNode; className?: string; style?: CSSProperties }) {
+export function Scene({
+  children,
+  className,
+  style,
+  active = true,
+}: {
+  children: ReactNode;
+  className?: string;
+  style?: CSSProperties;
+  active?: boolean;
+}) {
   const ref = useRef<HTMLDivElement>(null);
   const [mounted, setMounted] = useState(false);
 
@@ -34,7 +44,7 @@ export function Scene({ children, className, style }: { children: ReactNode; cla
   }, []);
 
   return (
-    <div ref={ref} aria-hidden="true" className={cn("scene3d", className)} style={style}>
+    <div ref={ref} aria-hidden="true" className={cn("scene3d", className)} style={style} data-active={active}>
       {mounted && <div className="scene3d-in grid h-full w-full place-items-center">{children}</div>}
     </div>
   );

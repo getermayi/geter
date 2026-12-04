@@ -49,7 +49,7 @@ export function Hero() {
 
           <div className="fade-up-in mt-10 flex flex-wrap items-center gap-x-8 gap-y-4" style={{ animationDelay: `${after + 0.1}s` }}>
             <Magnetic>
-              <ButtonLink href="/#work">{site.hero.primaryCta}</ButtonLink>
+              <ButtonLink href="/#services">{site.hero.primaryCta}</ButtonLink>
             </Magnetic>
             <Link href="/contact" className="link-underline inline-flex min-h-11 items-center text-[15px] font-medium">
               {site.hero.secondaryCta}

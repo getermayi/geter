@@ -24,9 +24,9 @@ npm run lint
 | "Taking on a couple of new projects" line | `availability` |
 | Hero headline (words with `em: true` use the italic serif) | `hero` |
 | "Recently worked with" names | `clients` |
-| The large scroll-lit paragraph | `statement` |
-| What I do (5 stacked cards) | `services` |
-| Scrolling capability words | `capabilities` |
+| Hello hook, rotating words, growth engine | `hello` |
+| What I build (7 services, scroll-driven 3D stage) | `services` |
+| Toolkit (skills in 3 disciplines + marquee) | `toolkit` |
 | How we'd work together | `approach` |
 | About text, belief line, values | `about` |
 | FAQ | `faqs` |
@@ -99,10 +99,12 @@ floating buttons or pop-ups. `/contact` adds a short form.
 - Hero: a 3D dot-globe drawn on `<canvas>` that rotates and leans toward the cursor, with floating status chips.
   It starts after the page has loaded and pauses when off-screen.
 - Headline words rise in; section headings slide up from a mask; a big paragraph lights up word by word as you scroll.
-- "What I do" cards stack on top of each other as you scroll, each with isometric 3D layers that lift on hover.
-- Project cards: 3D tilt with a soft spotlight that follows the cursor, plus parallax images.
-- Two capability marquees moving in opposite directions, a reading-progress line, magnetic button,
-  underline-draw links and a subtle film grain.
+- Hello: rotating headline words, a scroll-lit line and a "growth engine" panel with a light travelling through it.
+- What I build: text scrolls on the left while a sticky 3D stage swaps between CSS 3D objects (agent network,
+  dashboard, app phone, browser, target rings, cube, reel phone). Off-screen objects are paused.
+- Toolkit: three tilting discipline cards with 3D orbs, under a slow marquee.
+- Smooth wheel scrolling (Lenis, desktop only), a soft cursor ring, a 3D dot-wave in the footer,
+  a reading-progress line, magnetic button and underline-draw links.
 - Everything respects `prefers-reduced-motion` (simple fades, no movement).
 
 Most motion uses CSS + IntersectionObserver/canvas, with no animation library in the first load.

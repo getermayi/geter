@@ -198,9 +198,9 @@ function Network({ tint }: { tint: string }) {
   );
 }
 
-export function Object3D({ kind, tint, className }: { kind: ObjectKind; tint: string; className?: string }) {
+export function Object3D({ kind, tint, className, active = true }: { kind: ObjectKind; tint: string; className?: string; active?: boolean }) {
   return (
-    <Scene className={className}>
+    <Scene className={className} active={active}>
       {kind === "cube" && <Cube tint={tint} />}
       {kind === "phone" && <Phone tint={tint} />}
       {kind === "app" && <AppPhone tint={tint} />}
