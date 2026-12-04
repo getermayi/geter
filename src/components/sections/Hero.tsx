@@ -4,6 +4,7 @@ import { site } from "@/content/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { Magnetic } from "@/components/ui/Magnetic";
 import { Orb } from "@/components/ui/Orb";
+import { Terminal } from "@/components/ui/Terminal";
 
 const chipIcons = [Sparkles, MessageCircleReply, CalendarCheck2];
 const chipPos = ["left-[2%] top-[14%]", "right-[0%] top-[46%]", "left-[10%] bottom-[10%]"];
@@ -54,6 +55,13 @@ export function Hero() {
             <Link href="/contact" className="link-underline inline-flex min-h-11 items-center text-[15px] font-medium">
               {site.hero.secondaryCta}
             </Link>
+          </div>
+
+          <div className="fade-up-in mt-10" style={{ animationDelay: `calc(var(--intro-delay) + ${after + 0.2}s)` }}>
+            <Terminal
+              lines={site.hero.terminal}
+              className="inline-flex max-w-full items-center overflow-hidden whitespace-nowrap rounded-full border border-ink/10 bg-white/70 px-4 py-2.5 font-mono text-[12.5px] text-ink/80 shadow-[0_10px_30px_-20px_rgba(11,13,18,.4)]"
+            />
           </div>
         </div>
 

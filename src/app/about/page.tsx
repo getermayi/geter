@@ -83,7 +83,7 @@ export default function AboutPage() {
       </section>
 
       <section aria-labelledby="belief" className="relative overflow-hidden bg-dark py-24 text-white md:py-32">
-        <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.04]" />
+        <div aria-hidden="true" className="dot-grid pointer-events-none absolute inset-0" />
         <div aria-hidden="true" className="animate-blob pointer-events-none absolute left-1/2 top-1/2 h-[520px] w-[820px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/30 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
         <div className="container-x relative">
           <Reveal>

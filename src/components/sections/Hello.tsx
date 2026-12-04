@@ -44,7 +44,7 @@ export function Hello() {
         {/* The growth engine */}
         <Reveal className="mt-16 md:mt-24">
           <div className="engine relative overflow-hidden rounded-[32px] bg-dark p-6 text-white md:p-10">
-            <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.04]" />
+            <div aria-hidden="true" className="dot-grid pointer-events-none absolute inset-0" />
             <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-accent/30 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
 
             <div className="relative flex items-center justify-between gap-4">
@@ -60,13 +60,13 @@ export function Hello() {
 
             <Reveal trigger className="relative mt-8 md:mt-10">
               {/* Beam with a travelling pulse (desktop) */}
-              <div aria-hidden="true" className="absolute left-0 right-0 top-[22px] hidden h-px overflow-hidden md:block">
+              <div aria-hidden="true" className="absolute -top-5 left-0 right-0 hidden h-px overflow-hidden xl:block">
                 <div className="journey-line absolute inset-0 bg-gradient-to-r from-white/5 via-white/25 to-white/5" />
                 <div className="journey-runner absolute inset-0">
                   <span className="absolute right-0 top-1/2 h-[3px] w-40 -translate-y-1/2 rounded-full bg-gradient-to-r from-transparent via-[#9DB1FF] to-white" />
                 </div>
               </div>
-              <ol className="relative grid gap-3 md:grid-cols-4 md:gap-5">
+              <ol className="relative grid gap-3 sm:grid-cols-2 sm:gap-4 xl:grid-cols-4 xl:gap-5">
                 {h.journey.map((step, i) => {
                   const Icon = icons[i];
                   return (
@@ -75,14 +75,14 @@ export function Hello() {
                         className="journey-node group relative h-full rounded-[22px] border border-white/10 bg-white/[0.03] p-5 transition-colors duration-500 hover:bg-white/[0.06] md:p-6"
                         style={{ "--i": i } as CSSProperties}
                       >
-                        <div className="flex items-center justify-between">
-                          <span className="relative grid h-11 w-11 place-items-center rounded-2xl bg-white text-ink transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:rotate-[-6deg]">
+                        <div className="flex items-center justify-between gap-3">
+                          <span className="relative grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-white text-ink transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:rotate-[-6deg]">
                             <Icon size={20} aria-hidden="true" />
                           </span>
-                          <span className="rounded-full border border-white/15 px-2.5 py-1 text-[12px] text-white/70">{step.stat}</span>
+                          <span className="whitespace-nowrap rounded-full border border-white/15 px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-white/70">{step.stat}</span>
                         </div>
-                        <p className="mt-8 flex items-baseline gap-2 font-display text-[26px] font-semibold tracking-[-0.03em] md:text-[30px]">
-                          <span className="text-[13px] font-medium text-white/40">0{i + 1}</span>
+                        <p className="mt-8 flex items-baseline gap-2 font-display text-[26px] font-semibold tracking-[-0.03em] xl:text-[28px]">
+                          <span className="font-mono text-[12px] font-medium text-white/40">0{i + 1}</span>
                           {step.title}
                         </p>
                         <p className="mt-2 text-[15px] leading-relaxed text-white/65">{step.body}</p>

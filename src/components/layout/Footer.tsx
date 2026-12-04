@@ -18,7 +18,7 @@ export function Footer() {
 
   return (
     <footer id="site-footer" className="relative overflow-hidden bg-dark text-white">
-      <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.03]" />
+      <div aria-hidden="true" className="dot-grid pointer-events-none absolute inset-0" />
       <div aria-hidden="true" className="animate-blob pointer-events-none absolute -bottom-60 left-1/4 h-[560px] w-[760px] rounded-full bg-accent/25 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
       <DotWave className="pointer-events-none absolute inset-x-0 bottom-0 h-[60%] w-full opacity-60 [mask-image:linear-gradient(to_bottom,transparent,#000_35%)]" />
 

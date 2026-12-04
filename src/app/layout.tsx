@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Inter, Sora } from "next/font/google";
+import { Instrument_Serif, Inter, JetBrains_Mono, Sora } from "next/font/google";
 import { site } from "@/content/site";
 import { Footer } from "@/components/layout/Footer";
 import { Intro, IntroScript } from "@/components/layout/Intro";
@@ -12,6 +12,7 @@ import "./globals.css";
 
 const sora = Sora({ subsets: ["latin"], weight: ["600"], variable: "--font-sora", display: "swap" });
 const instrument = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["italic"], variable: "--font-instrument", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-jetbrains", display: "swap" });
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter", display: "swap" });
 
 const description =
@@ -79,7 +80,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN" className={`${sora.variable} ${inter.variable} ${instrument.variable}`} suppressHydrationWarning>
+    <html lang="en-IN" className={`${sora.variable} ${inter.variable} ${instrument.variable} ${mono.variable}`} suppressHydrationWarning>
       <body>
         <IntroScript />
         <Intro />

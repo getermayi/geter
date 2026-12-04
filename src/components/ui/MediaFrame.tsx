@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 /**
  * Renders a real image (next/image) when `src` is set, otherwise a branded
- * placeholder (tinted gradient + subtle weave texture + label). Set images in site.ts.
+ * placeholder (tinted gradient + subtle dot-matrix texture + label). Set images in site.ts.
  */
 export function MediaFrame({
   src,
@@ -33,7 +33,7 @@ export function MediaFrame({
           className="absolute inset-0"
           style={{ background: `radial-gradient(120% 90% at 20% 10%, ${tint} 0%, #0A0F1C 78%)` }}
         >
-          <div className="weave-bg absolute inset-0 opacity-[0.07]" />
+          <div className="dot-grid absolute inset-0" />
           {label && (
             <span className="absolute bottom-4 left-4 right-4 font-display text-lg font-semibold leading-tight text-white/90">
               {label}

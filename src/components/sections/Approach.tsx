@@ -6,7 +6,7 @@ export function Approach() {
   const a = site.approach;
   return (
     <section aria-labelledby="approach-title" className="section-y relative overflow-hidden bg-dark text-white">
-      <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.03]" />
+      <div aria-hidden="true" className="dot-grid pointer-events-none absolute inset-0" />
       <div aria-hidden="true" className="animate-blob pointer-events-none absolute -right-40 -top-20 h-[520px] w-[520px] rounded-full bg-accent/25 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
       <div className="container-x relative">
         <MaskHeading id="approach-title" eyebrow={a.eyebrow} lines={a.titleLines} dark className="text-white" />

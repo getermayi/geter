@@ -108,7 +108,7 @@ export function Services() {
                 className="relative h-full overflow-hidden rounded-[32px] border border-line"
                 style={{ background: `radial-gradient(80% 70% at 50% 45%, ${current.tint}26, #ffffff 72%)`, transition: "background 0.7s ease" }}
               >
-                <div aria-hidden="true" className="pointer-events-none absolute inset-0 [background-image:linear-gradient(var(--line)_1px,transparent_1px),linear-gradient(90deg,var(--line)_1px,transparent_1px)] [background-size:40px_40px] opacity-40 [mask-image:radial-gradient(ellipse_60%_55%_at_50%_50%,#000,transparent)]" />
+                <div aria-hidden="true" className="dot-grid-light pointer-events-none absolute inset-0" />
 
                 {/* Objects stacked; only the active one is shown and animating */}
                 {s.items.map((item, i) => (

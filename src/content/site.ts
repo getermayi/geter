@@ -75,6 +75,8 @@ export const site = {
     primaryCta: "See what I build",
     secondaryCta: "Let's talk",
     chips: ["AI agent replied · 2s", "Lead → booked", "Daily report sent"],
+    // Lines "typed" in the hero's terminal strip.
+    terminal: ["deploying ai-agent --channel whatsapp", "syncing live dashboard", "automating follow-ups", "shipping mobile app v1.0", "training model on your data"],
   },
 
   clients: {
