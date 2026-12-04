@@ -19,7 +19,7 @@ export function Footer() {
   return (
     <footer id="site-footer" className="relative overflow-hidden bg-dark text-white">
       <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.03]" />
-      <div aria-hidden="true" className="animate-blob pointer-events-none absolute -bottom-60 left-1/4 h-[560px] w-[760px] rounded-full bg-accent/25 blur-[160px]" />
+      <div aria-hidden="true" className="animate-blob pointer-events-none absolute -bottom-60 left-1/4 h-[560px] w-[760px] rounded-full bg-accent/25 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
       <DotWave className="pointer-events-none absolute inset-x-0 bottom-0 h-[60%] w-full opacity-60 [mask-image:linear-gradient(to_bottom,transparent,#000_35%)]" />
 
       <div className="container-x relative pb-10 pt-24 md:pt-32">
@@ -68,6 +68,9 @@ export function Footer() {
           <p>
             © 2026 {site.name} · {site.locationShort}
           </p>
+          <a href="#main" className="link-underline inline-flex min-h-11 items-center gap-2 hover:text-white md:order-last">
+            Back to top <span aria-hidden="true">↑</span>
+          </a>
           <nav aria-label="Footer">
             <ul className="flex flex-wrap gap-x-6 gap-y-2">
               {[{ label: "Home", href: "/" }, ...site.nav].map((l) => (

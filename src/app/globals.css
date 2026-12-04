@@ -188,8 +188,9 @@
 }
 
 /* ── Route change fade ───────────────────────────────────────────────── */
-@keyframes page-in { from { opacity: 0; } to { opacity: 1; } }
-.page-in { animation: page-in 0.4s ease-out both; }
+@keyframes page-in { from { opacity: 0; transform: translate3d(0, 14px, 0); } to { opacity: 1; transform: none; } }
+.page-in { animation: page-in 0.6s var(--ease) both; }
+@media (prefers-reduced-motion: reduce) { .page-in { animation: fade-in .3s ease both; transform: none; } }
 
 /* ── Marquee ─────────────────────────────────────────────────────────── */
 @keyframes marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
@@ -231,7 +232,8 @@
 .draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 0.6s var(--ease) forwards; }
 
 /* ── 3D tilt + spotlight (set by <Tilt>) ─────────────────────────────── */
-.tilt { transform-style: preserve-3d; transition: transform 0.6s var(--ease); will-change: transform; }
+.tilt { transform-style: preserve-3d; transition: transform 0.6s var(--ease); }
+.tilt:hover { will-change: transform; }
 .tilt-layer { transform: translateZ(40px); }
 .spotlight::before {
   content: "";
@@ -374,3 +376,80 @@
 .cursor-ring.is-hover { width: 64px; height: 64px; margin: -32px 0 0 -32px; background: rgba(47,91,255,.08); border-color: rgba(47,91,255,.5); }
 .cursor-ring.is-dark { border-color: rgba(255,255,255,.45); }
 @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .cursor-ring { display: none; } }
+
+/* ═════════════════════════════════════════════════════════════════════
+   INTRO (first visit). Total ≈ 2.4s. Hidden for repeat visits & reduced motion.
+   ═════════════════════════════════════════════════════════════════════ */
+:root { --intro-delay: 1.9s; }
+.intro-seen { --intro-delay: 0s; }
+.intro-seen .intro { display: none; }
+@media (prefers-reduced-motion: reduce) { :root { --intro-delay: 0s; } .intro { display: none; } }
+
+.intro {
+  position: fixed; inset: 0; z-index: 300; pointer-events: none;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: var(--dark); color: #fff;
+  animation: intro-out 1s cubic-bezier(.76, 0, .24, 1) 1.75s forwards;
+}
+.intro::after { /* curved lip that trails the curtain as it lifts */
+  content: ""; position: absolute; left: -10%; right: -10%; top: 100%; height: 14vh;
+  background: var(--dark); border-radius: 0 0 50% 50%;
+}
+@keyframes intro-out { to { transform: translate3d(0, calc(-100% - 15vh), 0); visibility: hidden; } }
+
+.intro-inner { text-align: center; animation: intro-inner-out .7s cubic-bezier(.76, 0, .24, 1) 1.6s forwards; }
+@keyframes intro-inner-out { to { transform: translate3d(0, -60px, 0); opacity: 0; } }
+
+.intro-word {
+  display: flex; justify-content: center; overflow: hidden; padding-bottom: .06em;
+  font-family: var(--font-display); font-weight: 600; letter-spacing: -0.05em; line-height: 1;
+  font-size: clamp(56px, 14vw, 200px);
+}
+.intro-word > span { display: inline-block; transform: translate3d(0, 110%, 0); animation: intro-letter .9s cubic-bezier(.22, 1, .36, 1) forwards; animation-delay: calc(var(--i) * 45ms + .1s); }
+.intro-dot { color: var(--accent); }
+@keyframes intro-letter { to { transform: translate3d(0, 0, 0); } }
+
+.intro-tag { margin-top: 18px; font-size: 13px; letter-spacing: .24em; text-transform: uppercase; color: rgba(255,255,255,.55); opacity: 0; animation: fade-in .6s ease .7s forwards; }
+
+.intro-foot {
+  position: absolute; left: 24px; right: 24px; bottom: 28px; display: flex; justify-content: space-between;
+  font-size: 13px; color: rgba(255,255,255,.5); letter-spacing: .08em; text-transform: uppercase;
+}
+@property --num { syntax: "<integer>"; inherits: false; initial-value: 0; }
+.intro-count { font-family: var(--font-display); font-weight: 600; color: #fff; counter-reset: num var(--num); animation: intro-count 1.5s cubic-bezier(.5, 0, .2, 1) .1s forwards; }
+.intro-count::after { content: counter(num) "%"; }
+@keyframes intro-count { to { --num: 100; } }
+.intro-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(255,255,255,.08); }
+.intro-bar > span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), #9DB1FF); transform-origin: left; transform: scaleX(0); animation: intro-bar 1.5s cubic-bezier(.5, 0, .2, 1) .1s forwards; }
+@keyframes intro-bar { to { transform: scaleX(1); } }
+@media (min-width: 768px) { .intro-foot { left: 48px; right: 48px; bottom: 36px; } }
+
+/* ═════════ Polished scrollbar (desktop) ═════════ */
+@media (hover: hover) and (pointer: fine) {
+  html { scrollbar-width: thin; scrollbar-color: rgba(11,13,18,.28) transparent; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: rgba(11,13,18,.22); border-radius: 999px; border: 3px solid var(--bg); }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(11,13,18,.4); }
+}
+
+/* ═════════ Scroll cue in the hero ═════════ */
+@keyframes cue { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(100%); } }
+.scroll-cue { position: relative; display: block; width: 1px; height: 44px; overflow: hidden; background: rgba(11,13,18,.12); }
+.scroll-cue::after { content: ""; position: absolute; inset: 0; background: var(--ink); animation: cue 2.2s cubic-bezier(.76,0,.24,1) infinite; }
+
+/* ═════════ About: slow rotating dashed halo behind the portrait ═════════ */
+.about-halo {
+  border: 1px dashed rgba(47,91,255,.28);
+  animation: halo-spin 40s linear infinite;
+  mask-image: linear-gradient(to bottom, #000 30%, transparent 85%);
+}
+@keyframes halo-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .about-halo { animation: none; } }
+
+/* ═════════ Horizontal slides ═════════ */
+.slides { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; padding-bottom: 4px; }
+.slides::-webkit-scrollbar { display: none; }
+.slides > * { scroll-snap-align: start; flex: 0 0 auto; }
+.slides.is-dragging { scroll-snap-type: none; scroll-behavior: auto; cursor: grabbing; }
+.slides.is-dragging * { user-select: none; pointer-events: none; }

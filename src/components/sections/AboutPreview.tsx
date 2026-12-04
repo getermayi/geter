@@ -1,44 +1,40 @@
-import Link from "next/link";
 import { site } from "@/content/site";
+import { ButtonLink } from "@/components/ui/Button";
 import { MaskHeading } from "@/components/ui/MaskHeading";
-import { MediaFrame } from "@/components/ui/MediaFrame";
 import { Reveal } from "@/components/ui/Reveal";
-import { Tilt } from "@/components/ui/Tilt";
+import { AboutPortrait } from "./AboutPortrait";
+import { Highlights } from "./Highlights";
 
 export function AboutPreview() {
+  const a = site.about;
   return (
-    <section aria-labelledby="about-title" className="section-y">
-      <div className="container-x grid items-center gap-14 lg:grid-cols-12 lg:gap-20">
-        <Reveal className="lg:col-span-5">
-          <Tilt className="mx-auto max-w-[440px] overflow-hidden rounded-[28px]" max={6}>
-            <MediaFrame
-              src={site.portrait}
-              alt={`Portrait of ${site.name}`}
-              label=""
-              className="aspect-[4/5] w-full"
-              sizes="(min-width: 1024px) 40vw, 90vw"
-            />
-            {!site.portrait && (
-              <span className="tilt-layer pointer-events-none absolute inset-0 grid place-items-center font-serif text-[120px] italic text-white/85">
-                G
-              </span>
-            )}
-          </Tilt>
-        </Reveal>
-        <div className="lg:col-span-7">
-          <MaskHeading id="about-title" eyebrow={site.about.eyebrow} lines={site.about.headingLines} />
-          <Reveal delay={0.1}>
-            <div className="text-lead mt-8 max-w-xl space-y-5 text-muted">
-              {site.about.short.map((p) => (
-                <p key={p}>{p}</p>
-              ))}
-            </div>
-            <p className="mt-10 max-w-xl font-serif text-[26px] italic leading-snug text-ink md:text-[32px]">“{site.about.belief}”</p>
-            <Link href="/about" className="link-underline mt-10 inline-flex min-h-11 items-center text-[15px] font-medium">
-              More about me
-            </Link>
+    <section aria-labelledby="about-title" className="section-y overflow-hidden">
+      <div className="container-x">
+        <div className="grid items-center gap-16 lg:grid-cols-12 lg:gap-20">
+          <Reveal className="lg:col-span-5">
+            <AboutPortrait />
           </Reveal>
+          <div className="lg:col-span-7">
+            <MaskHeading id="about-title" eyebrow={a.eyebrow} lines={a.headingLines} />
+            <Reveal delay={0.1}>
+              <div className="text-lead mt-8 max-w-xl space-y-5 text-muted">
+                {a.short.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+              </div>
+              <p className="mt-10 max-w-xl border-l-2 border-accent pl-5 font-serif text-[26px] italic leading-snug text-ink md:text-[32px]">
+                {a.belief}
+              </p>
+              <ButtonLink href="/about" variant="secondary" className="mt-10">
+                The full story
+              </ButtonLink>
+            </Reveal>
+          </div>
         </div>
+
+        <Reveal className="mt-20 md:mt-28">
+          <Highlights />
+        </Reveal>
       </div>
     </section>
   );

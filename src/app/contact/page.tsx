@@ -14,20 +14,20 @@ export default function ContactPage() {
   const c = site.contact;
   return (
     <section className="relative overflow-hidden pb-24 pt-[calc(var(--nav-h)+64px)] md:pb-32 md:pt-[calc(var(--nav-h)+112px)]">
-      <div aria-hidden="true" className="animate-blob pointer-events-none absolute -left-40 top-10 -z-10 h-[520px] w-[520px] rounded-full bg-accent/[0.08] blur-[120px]" />
+      <div aria-hidden="true" className="animate-blob pointer-events-none absolute -left-40 top-10 -z-10 h-[520px] w-[520px] rounded-full bg-accent/[0.08] [mask-image:radial-gradient(closest-side,#000,transparent)]" />
       <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-20">
         <div className="lg:col-span-5">
-          <p className="eyebrow fade-up-in flex items-center gap-3 text-muted">
+          <p className="eyebrow fade-up-in flex items-center gap-3 text-muted" style={{ animationDelay: "var(--intro-delay)" }}>
             <span className="h-px w-8 bg-ink/25" aria-hidden="true" />
             {c.eyebrow}
           </p>
-          <h1 className="text-display title-in mt-8">
+          <h1 className="text-display title-in mt-8" style={{ animationDelay: "var(--intro-delay)" }}>
             Let&apos;s <span className="serif-em text-accent">talk</span>.
           </h1>
-          <p className="text-lead fade-up-in mt-8 max-w-md text-muted" style={{ animationDelay: "0.15s" }}>
+          <p className="text-lead fade-up-in mt-8 max-w-md text-muted" style={{ animationDelay: "calc(var(--intro-delay) + 0.15s)" }}>
             {c.sub}
           </p>
-          <div className="fade-up-in mt-12 border-t border-line pt-8" style={{ animationDelay: "0.25s" }}>
+          <div className="fade-up-in mt-12 border-t border-line pt-8" style={{ animationDelay: "calc(var(--intro-delay) + 0.25s)" }}>
             <h2 className="text-h3">{c.formTitle}</h2>
             <p className="mt-3 max-w-sm text-muted">{c.formSub}</p>
             <p className="mt-8 text-[14px] text-muted">

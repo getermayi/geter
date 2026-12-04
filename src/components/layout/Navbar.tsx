@@ -54,7 +54,7 @@ export function Navbar() {
       <header
         className={cn(
           "fixed inset-x-0 top-0 z-50 h-[var(--nav-h)] transition-[transform,background-color,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]",
-          scrolled ? "border-b border-ink/[0.06] bg-[#f6f5f1]/75 backdrop-blur-xl" : "border-b border-transparent",
+          scrolled ? "border-b border-ink/[0.06] bg-[#f6f5f1]/90 backdrop-blur-md" : "border-b border-transparent",
           hidden && !menuOpen ? "-translate-y-full" : "translate-y-0",
         )}
       >

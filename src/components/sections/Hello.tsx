@@ -45,7 +45,7 @@ export function Hello() {
         <Reveal className="mt-16 md:mt-24">
           <div className="engine relative overflow-hidden rounded-[32px] bg-dark p-6 text-white md:p-10">
             <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.04]" />
-            <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-accent/30 blur-[100px]" />
+            <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-accent/30 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
 
             <div className="relative flex items-center justify-between gap-4">
               <h3 className="eyebrow flex items-center gap-3 text-white/70">

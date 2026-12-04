@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter, Sora } from "next/font/google";
 import { site } from "@/content/site";
 import { Footer } from "@/components/layout/Footer";
+import { Intro, IntroScript } from "@/components/layout/Intro";
 import { Navbar } from "@/components/layout/Navbar";
 import { UIProvider } from "@/components/layout/UIProvider";
 import { Cursor } from "@/components/ui/Cursor";
@@ -78,8 +79,10 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-IN" className={`${sora.variable} ${inter.variable} ${instrument.variable}`}>
-      <body className="grain">
+    <html lang="en-IN" className={`${sora.variable} ${inter.variable} ${instrument.variable}`} suppressHydrationWarning>
+      <body>
+        <IntroScript />
+        <Intro />
         <a
           href="#main"
           className="fixed left-4 top-3 z-[200] -translate-y-24 rounded-lg bg-ink px-4 py-3 font-medium text-white focus:translate-y-0"

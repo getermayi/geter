@@ -45,7 +45,7 @@ export function Toolkit() {
                 <div className="relative h-full overflow-hidden rounded-[28px] border border-line bg-surface p-7 md:p-8">
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full blur-[60px]"
+                    className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full [mask-image:radial-gradient(closest-side,#000,transparent)]"
                     style={{ background: `${g.tint}33` }}
                   />
                   <div className="tilt-layer flex items-center justify-between">

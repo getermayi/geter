@@ -218,25 +218,38 @@ export const site = {
   about: {
     eyebrow: "About",
     // Heading lines (wrap words in *asterisks* for the italic serif).
-    headingLines: ["Entrepreneur by nature.", "*Curious* by default."],
+    headingLines: ["Entrepreneur. Builder.", "*AI-native* problem solver."],
     short: [
-      "I'm Geter, an entrepreneur and builder from Itanagar who learns something new every single day.",
-      "I build AI and technology that solve problems the best way possible: agents that work while you sleep, software that runs the operation, apps and marketing that bring customers in. Then I make it simple enough that anyone on your team can use it.",
+      "I'm Geter Mayi, an entrepreneur from Itanagar who builds the systems most businesses only talk about.",
+      "AI agents, custom software, mobile apps and growth engines: designed, engineered and shipped by one person who understands both the technology and the business behind it.",
     ],
     long: [
-      "I'm Geter Mayi, an entrepreneur based in Itanagar, Arunachal Pradesh.",
-      "I'm curious about everything: how businesses grow, how people decide, how AI is changing the way we work. I learn something new almost every day, and put it to use straight away.",
-      "My favourite thing is a real problem. A business that's brilliant at its craft but invisible online. Enquiries slipping away at midnight. Ads with no clear return. I look at it from every angle and build what fixes it: AI agents and automated workflows, mobile apps, custom software and dashboards, and digital marketing that works at scale.",
-      "Alongside client work, I'm building MenuScan.ai, a digital menu and ordering system for restaurants.",
+      "I'm Geter Mayi, an entrepreneur and builder based in Itanagar, Arunachal Pradesh, working with businesses across India.",
+      "I sit at a rare intersection: I can design the brand, write the strategy, engineer the software and train the AI. That means nothing gets lost between agencies, freelancers and tools. One mind sees the whole system, and builds it to work together.",
+      "I'm AI-native by default. Agents, automations and LLM-powered workflows are how I think about problems, not an add-on. The result is businesses that reply in seconds, run on live data and grow without adding headcount.",
+      "I'm relentlessly curious. New models, new tools, new ideas, every week, and I put them to work straight away. Alongside client work, I'm co-building MenuScan.ai, a digital menu and ordering platform for restaurants.",
     ],
-    belief: "Give me a problem. I'll find the system that solves it.",
-    valuesTitle: "What drives me",
+    belief: "Give me a problem. I'll build the system that solves it.",
+    // Orbiting chips around the portrait.
+    orbit: ["AI agents", "Software", "Mobile apps", "Growth", "Brand", "Automation"],
+    // Highlight slides.
+    highlightsTitle: "What I bring",
+    highlights: [
+      { title: "Founder mindset", body: "I think like an owner. Every build has to earn its place in revenue, time saved or growth." },
+      { title: "AI-native builder", body: "Agents, automations and LLM workflows are my default tools, not an afterthought." },
+      { title: "End to end", body: "Strategy, design, engineering, launch. One mind across the entire stack, no hand-offs." },
+      { title: "Growth operator", body: "Brand, content and performance marketing that bring real customers through the door." },
+      { title: "Always learning", body: "New models and tools every week. Curiosity is the unfair advantage." },
+      { title: "Building MenuScan.ai", body: "Co-building a digital menu and ordering platform for restaurants." },
+    ],
+    valuesTitle: "How I operate",
     values: [
-      { title: "Curiosity", body: "New tools, new ideas, every day. Learning is the job." },
-      { title: "Problems first", body: "Tools change. The goal doesn't: solve the real problem." },
-      { title: "Keep it simple", body: "If it isn't simple, it won't last." },
+      { title: "Outcomes over output", body: "Success is measured in customers, hours saved and revenue, not deliverables." },
+      { title: "Simple beats clever", body: "The best system is the one your team actually uses, every day." },
+      { title: "Built to last, yours to own", body: "Clean, documented work. Your code, accounts and data always belong to you." },
     ],
   },
+
 
   faqHeading: { eyebrow: "Questions", lines: ["Things people", "often *ask*."] },
 

@@ -56,11 +56,11 @@ export default async function CaseStudyPage({ params }: { params: Promise<Params
           <Link href="/work" className="link-underline inline-flex min-h-11 items-center gap-2 text-[15px] text-muted hover:text-ink">
             <ArrowLeft size={16} aria-hidden="true" /> All work
           </Link>
-          <h1 className="text-display title-in mt-8 max-w-5xl">{cs.client}</h1>
-          <p className="text-lead fade-up-in mt-6 max-w-2xl text-muted" style={{ animationDelay: "0.15s" }}>
+          <h1 className="text-display title-in mt-8 max-w-5xl" style={{ animationDelay: "var(--intro-delay)" }}>{cs.client}</h1>
+          <p className="text-lead fade-up-in mt-6 max-w-2xl text-muted" style={{ animationDelay: "calc(var(--intro-delay) + 0.15s)" }}>
             {cs.summary}
           </p>
-          <dl className="fade-up-in mt-12 grid grid-cols-2 gap-6 border-t border-line pt-6 md:grid-cols-4" style={{ animationDelay: "0.25s" }}>
+          <dl className="fade-up-in mt-12 grid grid-cols-2 gap-6 border-t border-line pt-6 md:grid-cols-4" style={{ animationDelay: "calc(var(--intro-delay) + 0.25s)" }}>
             {[
               ["Industry", cs.industry],
               ["Location", cs.location],

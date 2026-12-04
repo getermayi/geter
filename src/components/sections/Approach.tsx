@@ -7,7 +7,7 @@ export function Approach() {
   return (
     <section aria-labelledby="approach-title" className="section-y relative overflow-hidden bg-dark text-white">
       <div aria-hidden="true" className="weave-bg pointer-events-none absolute inset-0 opacity-[0.03]" />
-      <div aria-hidden="true" className="animate-blob pointer-events-none absolute -right-40 -top-20 h-[520px] w-[520px] rounded-full bg-accent/25 blur-[140px]" />
+      <div aria-hidden="true" className="animate-blob pointer-events-none absolute -right-40 -top-20 h-[520px] w-[520px] rounded-full bg-accent/25 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
       <div className="container-x relative">
         <MaskHeading id="approach-title" eyebrow={a.eyebrow} lines={a.titleLines} dark className="text-white" />
         <ol className="mt-16 grid gap-px overflow-hidden rounded-[28px] border border-white/10 bg-white/10 md:mt-20 md:grid-cols-2 lg:grid-cols-4">
