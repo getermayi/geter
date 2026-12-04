@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/content/site";
 import { AboutPortrait } from "@/components/sections/AboutPortrait";
-import { Approach } from "@/components/sections/Approach";
-import { Highlights } from "@/components/sections/Highlights";
+import { NowLine } from "@/components/sections/AboutPreview";
 import { ButtonLink } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -34,7 +33,10 @@ export default function AboutPage() {
   return (
     <>
       <section className="relative overflow-hidden pb-20 pt-[calc(var(--nav-h)+64px)] md:pb-32 md:pt-[calc(var(--nav-h)+112px)]">
-        <div aria-hidden="true" className="animate-blob pointer-events-none absolute -right-40 -top-40 -z-10 h-[620px] w-[620px] rounded-full bg-accent/[0.1] [mask-image:radial-gradient(closest-side,#000,transparent)]" />
+        <div
+          aria-hidden="true"
+          className="animate-blob pointer-events-none absolute -right-40 -top-40 -z-10 h-[620px] w-[620px] rounded-full bg-accent/[0.1] [mask-image:radial-gradient(closest-side,#000,transparent)]"
+        />
         <div className="container-x grid items-center gap-16 lg:grid-cols-12 lg:gap-20">
           <div className="lg:col-span-7">
             <p className="eyebrow fade-up-in flex items-center gap-3 text-muted" style={{ animationDelay: "var(--intro-delay)" }}>
@@ -49,10 +51,10 @@ export default function AboutPage() {
               ))}
             </h1>
             <p className="text-lead fade-up-in mt-8 max-w-2xl text-muted" style={{ animationDelay: "calc(var(--intro-delay) + 0.15s)" }}>
-              {a.short[1]}
+              {a.short[0]}
             </p>
             <div className="fade-up-in mt-10 flex flex-wrap gap-3" style={{ animationDelay: "calc(var(--intro-delay) + 0.25s)" }}>
-              <ButtonLink href="/contact">Work with me</ButtonLink>
+              <ButtonLink href="/contact">Get in touch</ButtonLink>
               <ButtonLink href="/#services" variant="secondary">
                 What I build
               </ButtonLink>
@@ -75,29 +77,19 @@ export default function AboutPage() {
           <div className="space-y-7 lg:col-span-8">
             {a.long.map((p, i) => (
               <Reveal key={p} delay={i * 0.05}>
-                <p className={i === 0 ? "font-display text-[26px] font-semibold leading-[1.25] tracking-[-0.02em] md:text-[34px]" : "text-lead text-muted"}>{p}</p>
+                <p className={i === 0 ? "font-display text-[26px] font-semibold leading-[1.25] tracking-[-0.02em] md:text-[34px]" : "text-lead text-muted"}>
+                  {p}
+                </p>
               </Reveal>
             ))}
+            <Reveal>
+              <NowLine className="text-lead border-t border-line pt-7 text-ink" />
+            </Reveal>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="belief" className="relative overflow-hidden bg-dark py-24 text-white md:py-32">
-        <div aria-hidden="true" className="dot-grid pointer-events-none absolute inset-0" />
-        <div aria-hidden="true" className="animate-blob pointer-events-none absolute left-1/2 top-1/2 h-[520px] w-[820px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/30 [mask-image:radial-gradient(closest-side,#000,transparent)]" />
-        <div className="container-x relative">
-          <Reveal>
-            <p id="belief" className="mx-auto max-w-4xl text-center font-serif text-[36px] italic leading-[1.12] md:text-[64px]">
-              “{a.belief}”
-            </p>
-          </Reveal>
-          <Reveal className="mt-20">
-            <Highlights dark />
-          </Reveal>
-        </div>
-      </section>
-
-      <section aria-labelledby="values-title" className="section-y">
+      <section aria-labelledby="values-title" className="border-t border-line py-20 md:py-28">
         <div className="container-x">
           <h2 id="values-title" className="eyebrow flex items-center gap-3 text-muted">
             <span className="h-px w-8 bg-ink/25" aria-hidden="true" />
@@ -114,7 +106,6 @@ export default function AboutPage() {
           </ul>
         </div>
       </section>
-      <Approach />
     </>
   );
 }

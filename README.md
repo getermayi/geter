@@ -23,13 +23,11 @@ npm run lint
 | Portrait photo | `portrait` |
 | "Taking on a couple of new projects" line | `availability` |
 | Hero headline (words with `em: true` use the italic serif) | `hero` |
-| "Recently worked with" names | `clients` |
-| Hello hook, rotating words, growth engine | `hello` |
-| What I build (7 services, scroll-driven 3D stage) | `services` |
-| Toolkit (skills in 3 disciplines + marquee) | `toolkit` |
-| How we'd work together | `approach` |
-| About text, belief line, values | `about` |
-| FAQ | `faqs` |
+| "Worked with" names | `clients` |
+| What I do (4 items, hover swaps the 3D object) | `services` |
+| How I work (4 steps) | `approach` |
+| About text, "Now" line, values | `about` |
+| FAQ (on the contact page) | `faqs` |
 | Contact page & form options | `contact` |
 | Footer headline | `footer` |
 | Projects (cards + `/work/[slug]` pages) | `caseStudies` |
@@ -96,13 +94,11 @@ Search `site.ts` for `TODO`:
 floating buttons or pop-ups. `/contact` adds a short form.
 
 **Motion & 3D**
-- Hero: a 3D dot-globe drawn on `<canvas>` that rotates and leans toward the cursor, with floating status chips.
+- Hero: a 3D dot-globe drawn on `<canvas>` that rotates and leans toward the cursor, plus a typing terminal line.
   It starts after the page has loaded and pauses when off-screen.
-- Headline words rise in; section headings slide up from a mask; a big paragraph lights up word by word as you scroll.
-- Hello: rotating headline words, a scroll-lit line and a "growth engine" panel with a light travelling through it.
-- What I build: text scrolls on the left while a sticky 3D stage swaps between CSS 3D objects (agent network,
-  dashboard, app phone, browser, target rings, cube, reel phone). Off-screen objects are paused.
-- Toolkit: three tilting discipline cards with 3D orbs, under a slow marquee.
+- Headline words rise in; section headings slide up from a mask.
+- What I do: a short list; hovering a row swaps a CSS 3D object beside it (agent network, dashboard,
+  app phone, target rings). Off-screen objects are paused.
 - Smooth wheel scrolling (Lenis, desktop only), a soft cursor ring, a 3D dot-wave in the footer,
   a reading-progress line, magnetic button and underline-draw links.
 - Everything respects `prefers-reduced-motion` (simple fades, no movement).

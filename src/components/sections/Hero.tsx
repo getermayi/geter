@@ -1,13 +1,9 @@
-import { CalendarCheck2, MessageCircleReply, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { site } from "@/content/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { Magnetic } from "@/components/ui/Magnetic";
 import { Orb } from "@/components/ui/Orb";
 import { Terminal } from "@/components/ui/Terminal";
-
-const chipIcons = [Sparkles, MessageCircleReply, CalendarCheck2];
-const chipPos = ["left-[2%] top-[14%]", "right-[0%] top-[46%]", "left-[10%] bottom-[10%]"];
 
 export function Hero() {
   // Split the headline into words, keeping track of which ones are set in the serif.
@@ -50,9 +46,9 @@ export function Hero() {
 
           <div className="fade-up-in mt-10 flex flex-wrap items-center gap-x-8 gap-y-4" style={{ animationDelay: `calc(var(--intro-delay) + ${after + 0.1}s)` }}>
             <Magnetic>
-              <ButtonLink href="/#services">{site.hero.primaryCta}</ButtonLink>
+              <ButtonLink href="/contact">{site.hero.primaryCta}</ButtonLink>
             </Magnetic>
-            <Link href="/contact" className="link-underline inline-flex min-h-11 items-center text-[15px] font-medium">
+            <Link href="/#services" className="link-underline inline-flex min-h-11 items-center text-[15px] font-medium">
               {site.hero.secondaryCta}
             </Link>
           </div>
@@ -67,22 +63,6 @@ export function Hero() {
 
         <div className="fade-up-in relative mx-auto aspect-square w-full max-w-[520px] lg:col-span-5 lg:max-w-none" style={{ animationDelay: "calc(var(--intro-delay) + 0.35s)" }}>
           <Orb className="absolute inset-0 h-full w-full" />
-          {site.hero.chips.map((chip, i) => {
-            const Icon = chipIcons[i % chipIcons.length];
-            return (
-              <div key={chip} className={`absolute ${chipPos[i]} fade-up-in`} style={{ animationDelay: `calc(var(--intro-delay) + ${1.2 + i * 0.3}s)` }}>
-                <div
-                  className="float-y flex items-center gap-2.5 rounded-2xl border border-ink/[0.06] bg-white/95 px-3.5 py-2.5 text-[13px] font-medium text-ink shadow-[0_20px_40px_-20px_rgba(11,13,18,0.35)]"
-                  style={{ animationDelay: `calc(var(--intro-delay) + ${i * -2.3}s)` }}
-                >
-                  <span className="grid h-7 w-7 place-items-center rounded-full bg-accent-soft text-accent">
-                    <Icon size={14} aria-hidden="true" />
-                  </span>
-                  {chip}
-                </div>
-              </div>
-            );
-          })}
         </div>
 
         <div className="fade-up-in relative z-10 lg:col-span-12" style={{ animationDelay: `calc(var(--intro-delay) + ${after + 0.3}s)` }}>
@@ -96,7 +76,7 @@ export function Hero() {
                 </li>
               ))}
             </ul>
-            <a href="#hello-title" className="ml-auto hidden items-center gap-3 md:flex" aria-label="Scroll to the next section">
+            <a href="#services-title" className="ml-auto hidden items-center gap-3 md:flex" aria-label="Scroll to the next section">
               <span className="eyebrow text-muted">Scroll</span>
               <span className="scroll-cue" aria-hidden="true" />
             </a>

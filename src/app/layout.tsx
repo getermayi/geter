@@ -16,7 +16,7 @@ const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["400", "500"], variab
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-inter", display: "swap" });
 
 const description =
-  "Geter Mayi builds AI and technology that solve real business problems: AI agents and workflow automation, mobile apps, custom software and dashboards, websites, brand and digital marketing at scale. Based in Itanagar, Arunachal Pradesh.";
+  "Geter Mayi is an entrepreneur in Itanagar, Arunachal Pradesh, who builds AI agents, custom software, apps and websites, and the marketing around them, to help businesses grow.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

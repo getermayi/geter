@@ -65,203 +65,100 @@ export const site = {
   ],
 
   hero: {
-    eyebrow: "Geter Mayi · Itanagar, Arunachal Pradesh",
     // Words with `em: true` are set in the italic serif.
     headline: [
-      { text: "I build the AI that makes your business" },
-      { text: "unstoppable.", em: true },
+      { text: "I build AI and software that help businesses" },
+      { text: "grow.", em: true },
     ],
-    sub: "Websites, apps, AI agents and marketing engines, wired into one intelligent system that works around the clock, online and on the ground. Less busywork. More customers. Growth that compounds.",
-    primaryCta: "See what I build",
-    secondaryCta: "Let's talk",
-    chips: ["AI agent replied · 2s", "Lead → booked", "Daily report sent"],
+    sub: "I'm Geter, an entrepreneur from Itanagar. I design and build AI agents, apps, custom software and the marketing around them, so small teams can do a lot more with a lot less.",
+    primaryCta: "Get in touch",
+    secondaryCta: "What I do",
     // Lines "typed" in the hero's terminal strip.
-    terminal: ["deploying ai-agent --channel whatsapp", "syncing live dashboard", "automating follow-ups", "shipping mobile app v1.0", "training model on your data"],
+    terminal: ["building menuscan.ai", "deploying ai-agent --channel whatsapp", "syncing live dashboard", "automating follow-ups"],
   },
 
   clients: {
-    label: "Recently worked with",
+    label: "Worked with",
     names: ["Lynn Luxe Event Studio", "TP Cakes & Bakes", "Siang Trust Yoga", "Dental clinics in Aalo & Itanagar"],
   },
 
-  hello: {
-    eyebrow: "Hello",
-    lead: "You didn't start a business to answer the same question fifty times a day.",
-    prefix: "Let the system",
-    // These rotate in the headline.
-    words: ["reply instantly.", "follow up.", "fill your calendar.", "run the numbers."],
-    line: "I design the brand, build the technology and train the AI, so your business attracts customers, serves them and grows, even while you sleep.",
-    engineTitle: "The growth engine",
-    journey: [
-      { title: "Attract", body: "Content, ads and a brand people stop for.", stat: "Always on" },
-      { title: "Convert", body: "Sites and apps that turn visitors into bookings.", stat: "One tap" },
-      { title: "Automate", body: "AI agents reply, follow up and handle the busywork.", stat: "24 / 7" },
-      { title: "Scale", body: "Live dashboards show what works. We double down.", stat: "Compounding" },
-    ],
-  },
-
   services: {
-    eyebrow: "What I build",
+    eyebrow: "What I do",
     // Heading lines (wrap a word in *asterisks* for the italic serif).
-    titleLines: ["One intelligent system.", "*Every* part of your business."],
+    titleLines: ["Four things,", "done *properly*."],
     items: [
       {
         label: "AI agents & automation",
-        title: "Hire a team that *never* sleeps.",
-        body: "Custom agentic AI that answers customers, qualifies leads, books appointments and runs your workflows around the clock.",
-        outcome: "Hours back every week. Not a single lead left waiting.",
-        tags: ["Agentic AI", "AI agents", "Workflow automation", "n8n"],
+        body: "Assistants that reply to customers, qualify leads, book appointments and take care of repetitive work, day and night.",
+        tags: ["Agentic AI", "WhatsApp AI", "n8n"],
         tint: "#16A34A",
-        textTint: "#15803D", // darker shade for text contrast
         object: "network",
       },
       {
         label: "Custom software & dashboards",
-        title: "Your whole business on *one* screen.",
-        body: "Custom software, CRMs and live dashboards shaped around exactly how you work.",
-        outcome: "Decisions in seconds, not spreadsheets.",
-        tags: ["Custom software", "Dashboards", "CRMs", "Integrations"],
+        body: "Internal tools, CRMs and live dashboards shaped around how your business actually works.",
+        tags: ["Web apps", "CRMs", "Integrations"],
         tint: "#0284C7",
-        textTint: "#0369A1", // darker shade for text contrast
         object: "dashboard",
       },
       {
-        label: "Mobile apps",
-        title: "Live in your customers' *pocket*.",
-        body: "iOS and Android apps for bookings, orders and loyalty that people actually keep.",
-        outcome: "A direct line to your customers, every day.",
-        tags: ["iOS & Android", "Bookings & orders", "Loyalty"],
+        label: "Mobile apps & websites",
+        body: "Fast apps and websites with booking, payments and WhatsApp built in.",
+        tags: ["iOS & Android", "Next.js", "Payments"],
         tint: "#DB2777",
-        textTint: "#BE185D", // darker shade for text contrast
         object: "app",
       },
       {
-        label: "Websites",
-        title: "A website that *sells* while you sleep.",
-        body: "Lightning-fast sites with booking, payments and WhatsApp built right in.",
-        outcome: "Visitors become customers, without a phone call.",
-        tags: ["High-performance sites", "Booking & payments", "WhatsApp flows"],
-        tint: "#0EA5A4",
-        textTint: "#0F766E", // darker shade for text contrast
-        object: "browser",
-      },
-      {
-        label: "Digital marketing at scale",
-        title: "Growth on *autopilot*.",
-        body: "Data-driven campaigns, funnels and tracking that scale what works and cut what doesn't.",
-        outcome: "Every rupee working harder than the last.",
-        tags: ["Meta ads", "Funnels", "Lead generation", "Analytics"],
+        label: "Brand & growth",
+        body: "Identity, content and ads that bring the right people in, measured and improved every month.",
+        tags: ["Brand", "Reels", "Meta ads"],
         tint: "#F97316",
-        textTint: "#C2410C", // darker shade for text contrast
         object: "rings",
       },
-      {
-        label: "Brand & identity",
-        title: "Unforgettable at *first* glance.",
-        body: "Identity, design systems and visuals that make you the obvious premium choice.",
-        outcome: "Customers trust you before you say a word.",
-        tags: ["Identity", "Design systems", "Visual direction"],
-        tint: "#2F5BFF",
-        textTint: "#2F5BFF",
-        object: "cube",
-      },
-      {
-        label: "Content & video",
-        title: "Content that *stops* the scroll.",
-        body: "Reels, cinematic video and motion design with a point of view, planned and produced every month.",
-        outcome: "Attention, turned into demand.",
-        tags: ["Reels", "Cinematic video", "Motion design"],
-        tint: "#7C5CFF",
-        textTint: "#6D4AFF", // darker shade for text contrast
-        object: "phone",
-      },
     ],
-  },
-
-  toolkit: {
-    eyebrow: "The toolkit",
-    titleLines: ["Three disciplines.", "*One* builder."],
-    sub: "Most people are good at one of these. Real growth happens where all three meet.",
-    groups: [
-      {
-        name: "Intelligence",
-        line: "AI that thinks, decides and acts.",
-        skills: ["Agentic AI", "Custom AI agents", "Workflow automation", "WhatsApp & chat AI", "Lead qualification", "n8n"],
-        tint: "#16A34A",
-      },
-      {
-        name: "Engineering",
-        line: "Software that runs the business.",
-        skills: ["Mobile apps", "Custom software", "Live dashboards", "High-performance websites", "Booking & payments", "Integrations & APIs"],
-        tint: "#2F5BFF",
-      },
-      {
-        name: "Growth",
-        line: "Attention, turned into revenue.",
-        skills: ["Digital marketing at scale", "Meta ads", "Funnels & lead gen", "Brand identity", "Reels & cinematic video", "Content strategy"],
-        tint: "#F97316",
-      },
-    ],
-    // Large words that scroll across the section.
-    marquee: ["Agentic AI", "Automation", "Mobile apps", "Custom software", "Dashboards", "Websites", "Growth marketing", "Brand", "Video"],
   },
 
   approach: {
-    eyebrow: "Working process",
-    titleLines: ["Four steps.", "No *guesswork*."],
+    eyebrow: "How I work",
+    titleLines: ["Simple process.", "No *guesswork*."],
     steps: [
-      { title: "Understand", body: "I map how your business really runs: where time leaks, where customers drop off." },
-      { title: "Strategy", body: "The highest-leverage moves first. Which AI, which software, which channels, and why." },
-      { title: "Execute", body: "Designed, built and launched fast, with you in the loop at every step." },
-      { title: "Optimize", body: "Live data shows what works. The system learns, and gets sharper every month." },
+      { title: "Understand", body: "How your business runs, and where time and customers slip away." },
+      { title: "Strategy", body: "The few changes that matter most, in the right order." },
+      { title: "Execute", body: "Built and launched quickly, with you in the loop." },
+      { title: "Optimize", body: "Measured and improved, month after month." },
     ],
   },
 
   about: {
     eyebrow: "About",
     // Heading lines (wrap words in *asterisks* for the italic serif).
-    headingLines: ["Entrepreneur. Builder.", "*AI-native* problem solver."],
+    headingLines: ["Entrepreneur, builder,", "*always* curious."],
     short: [
-      "I'm Geter Mayi, an entrepreneur from Itanagar who builds the systems most businesses only talk about.",
-      "AI agents, custom software, mobile apps and growth engines: designed, engineered and shipped by one person who understands both the technology and the business behind it.",
+      "I'm Geter Mayi, an entrepreneur from Itanagar, Arunachal Pradesh. I enjoy solving business problems with technology, and AI has become my favourite tool for it.",
+      "I usually work end to end: the idea, the design, the build and the launch. Fewer hand-offs, fewer things lost in between.",
     ],
+    now: "Co-building MenuScan.ai, a digital menu and ordering platform for restaurants.",
     long: [
-      "I'm Geter Mayi, an entrepreneur and builder based in Itanagar, Arunachal Pradesh, working with businesses across India.",
-      "I sit at a rare intersection: I can design the brand, write the strategy, engineer the software and train the AI. That means nothing gets lost between agencies, freelancers and tools. One mind sees the whole system, and builds it to work together.",
-      "I'm AI-native by default. Agents, automations and LLM-powered workflows are how I think about problems, not an add-on. The result is businesses that reply in seconds, run on live data and grow without adding headcount.",
-      "I'm relentlessly curious. New models, new tools, new ideas, every week, and I put them to work straight away. Alongside client work, I'm co-building MenuScan.ai, a digital menu and ordering platform for restaurants.",
+      "I'm Geter Mayi, an entrepreneur based in Itanagar, Arunachal Pradesh, working with businesses across India.",
+      "I build AI agents, custom software, mobile apps and websites, and look after the brand and marketing around them. Because one person sees the whole picture, everything is built to work together.",
+      "I'm curious by nature. New models and tools appear every week, and I enjoy finding the ones that genuinely help a business, then putting them to work.",
     ],
-    belief: "Give me a problem. I'll build the system that solves it.",
-    // Orbiting chips around the portrait.
-    orbit: ["AI agents", "Software", "Mobile apps", "Growth", "Brand", "Automation"],
-    // Highlight slides.
-    highlightsTitle: "What I bring",
-    highlights: [
-      { title: "Founder mindset", body: "I think like an owner. Every build has to earn its place in revenue, time saved or growth." },
-      { title: "AI-native builder", body: "Agents, automations and LLM workflows are my default tools, not an afterthought." },
-      { title: "End to end", body: "Strategy, design, engineering, launch. One mind across the entire stack, no hand-offs." },
-      { title: "Growth operator", body: "Brand, content and performance marketing that bring real customers through the door." },
-      { title: "Always learning", body: "New models and tools every week. Curiosity is the unfair advantage." },
-      { title: "Building MenuScan.ai", body: "Co-building a digital menu and ordering platform for restaurants." },
-    ],
-    valuesTitle: "How I operate",
+    valuesTitle: "What I care about",
     values: [
-      { title: "Outcomes over output", body: "Success is measured in customers, hours saved and revenue, not deliverables." },
-      { title: "Simple beats clever", body: "The best system is the one your team actually uses, every day." },
-      { title: "Built to last, yours to own", body: "Clean, documented work. Your code, accounts and data always belong to you." },
+      { title: "Results over deliverables", body: "What counts is customers, hours saved and revenue." },
+      { title: "Simple over clever", body: "The best system is the one your team actually uses." },
+      { title: "Yours to own", body: "Your code, accounts and data always belong to you." },
     ],
   },
 
-
-  faqHeading: { eyebrow: "Questions", lines: ["Things people", "often *ask*."] },
+  faqHeading: { eyebrow: "Questions", lines: ["Common *questions*."] },
 
   faqs: [
-    { q: "What exactly is an AI agent?", a: "Think of it as a digital team member. It can reply to customers on WhatsApp or your website, answer questions, qualify leads, book appointments and update your records, instantly and around the clock, within rules you set." },
-    { q: "Do you build apps, software and websites too?", a: "Yes. Mobile apps, custom software, dashboards and high-performance websites. The AI and the marketing work best when they sit on top of good software, so I build the whole stack." },
-    { q: "Do I need everything at once?", a: "No. We start with the one change that frees up the most time or brings in the most customers, then build from there." },
-    { q: "Is AI right for a small business?", a: "Especially for a small business. AI gives a small team the reach and speed of a much bigger one, without the payroll." },
+    { q: "What exactly is an AI agent?", a: "A digital team member. It replies to customers on WhatsApp or your website, answers questions, qualifies leads and books appointments, instantly and around the clock, within rules you set." },
+    { q: "Do I need everything at once?", a: "No. We start with the one change that saves the most time or brings in the most customers, then build from there." },
+    { q: "Is AI worth it for a small business?", a: "Often more than for a big one. It gives a small team the speed and reach of a much larger one." },
     { q: "Do you work outside Arunachal?", a: "Yes. I'm based in Itanagar and work with businesses across the Northeast, India and beyond." },
-    { q: "What does it cost?", a: "It depends on what we build. After a short conversation you'll get a clear plan and a fixed quote, so there are no surprises." },
+    { q: "What does it cost?", a: "It depends on what we build. After a short conversation you get a clear plan and a fixed quote." },
   ],
 
   contact: {
@@ -269,7 +166,7 @@ export const site = {
     title: "Let's talk.",
     sub: "Tell me what you'd like to automate, build or grow. I usually reply the same day.",
     formTitle: "Or write to me here",
-    formSub: "A few lines is plenty. I'll come back with ideas on what AI and technology could do for you, no strings attached.",
+    formSub: "A few lines is plenty. I'll reply with honest thoughts on what could help, no strings attached.",
     interests: ["Brand & content", "Website", "Mobile app", "Custom software", "AI & automation", "Marketing", "Not sure yet"],
     // "Rs" instead of the rupee symbol: that glyph is outside the Latin font subset and would load an extra ~84 KB font file.
     budgets: ["Under Rs 15,000", "Rs 15,000 – 40,000", "Rs 40,000 – 1,00,000", "Rs 1,00,000+", "Not sure yet"],
@@ -277,9 +174,8 @@ export const site = {
   },
 
   footer: {
-    title: "Ready to build something smarter?",
+    title: "Have something in mind?",
     titleEm: "Let's talk.",
-    line: "AI agents, software, apps and growth systems for businesses that want to win.",
   },
 
   caseStudies: [
